@@ -23,3 +23,8 @@ We will also record the data provided by the Gyroscope, the accelerometer and th
 For the best collaboration of the group, the software GitHub is going to be used, as it allows to share data and work on the same project at the same time. 
 
 
+***
+
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/photo_1.gif" width="500" />
+
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/photo_2.gif" width="500" />
