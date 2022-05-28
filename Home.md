@@ -28,3 +28,16 @@ For the best collaboration of the group, the software GitHub is going to be used
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/photo_1.gif" width="500" />
 
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/photo_2.gif" width="500" />
+
+### NDVI
+**Lago Balqaš**
+
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_173.jpg" width="500" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_173.jpg" width="500" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_173.jpg" width="500" />
+
+**Montagne della Cina**
+
+**Canale della Manica**
+
+**Montagne al confine della Russia**
