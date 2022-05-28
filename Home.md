@@ -31,12 +31,21 @@ For the best collaboration of the group, the software GitHub is going to be used
 ### NDVI
 **Lago Balqaš**
 
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_173.jpg" width="400" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_173.jpg" width="400" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_173.jpg" width="400" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_173.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_173.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_173.jpg" width="300" />
 
 **Montagne della Cina**
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_259.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_259.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_259.jpg" width="300" />
 
 **Canale della Manica**
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_484.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_484.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_484.jpg" width="300" />
 
 **Montagne al confine della Russia**
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_509.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_509.jpg" width="300" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_509.jpg" width="300" />
