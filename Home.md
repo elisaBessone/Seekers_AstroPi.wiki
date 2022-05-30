@@ -62,7 +62,7 @@ Per la miglior collaborazione del gruppo verrà sfruttato il software Github, il
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_484.jpg" width="250" />
 
 
-**Montagne al confine della Russia**
+**Montagne al confine con la Russia**
 
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_509.jpg" width="250" />
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_509.jpg" width="250" />
