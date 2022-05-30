@@ -31,6 +31,13 @@ For the best collaboration of the group, the software GitHub is going to be used
 ***
 
 ### NDVI
+**Sampeyre**
+
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_126.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_126.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted126.jpg" width="250" />
+
+
 **Lago Balqaš**
 
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_173.jpg" width="250" />
@@ -62,4 +69,6 @@ For the best collaboration of the group, the software GitHub is going to be used
 
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_198.jpg" width="250" />
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_198.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_198.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_198.jpg" width="250" />
+
+
