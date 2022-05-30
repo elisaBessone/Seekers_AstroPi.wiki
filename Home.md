@@ -57,3 +57,9 @@ For the best collaboration of the group, the software GitHub is going to be used
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_509.jpg" width="250" />
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_509.jpg" width="250" />
 <img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_509.jpg" width="250" />
+
+**Montagne innevate della Cina**
+
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_198.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_198.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_198.jpg" width="250" />
