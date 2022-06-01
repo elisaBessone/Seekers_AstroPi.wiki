@@ -34,44 +34,28 @@ Per la miglior collaborazione del gruppo verrà sfruttato il software Github, il
 ***
 
 ### NDVI
-**Sampeyre**
+**Montagne Slovacche**
 
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_126.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_126.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted126.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndviContrasted_135.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_blackWhite_135.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_color_135.jpg" width="250" />
+
+**Montagne Russe**
+
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndviContrasted_149.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_blackWhite_149.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_color_149.jpg" width="250" />
 
 
-**Lago Balqaš**
+**Lago Baqas**
 
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_173.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_173.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_173.jpg" width="250" />
-
-
-**Montagne della Cina**
-
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_259.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_259.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_259.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndviContrasted_173.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_blackWhite_173.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_color_173.jpg" width="250" />
 
 
 **Canale della Manica**
 
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_484.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_484.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_484.jpg" width="250" />
-
-
-**Montagne al confine con la Russia**
-
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_509.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_509.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_509.jpg" width="250" />
-
-**Montagne innevate della Cina**
-
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/photo_198.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_198.jpg" width="250" />
-<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img/ndvi_constrasted_198.jpg" width="250" />
-
-
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndviContrasted_485.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_blackWhite_485.jpg" width="250" />
+<img src="https://github.com/elisaBessone/Seekers_AstroPi/blob/main/img_github/ndvi_color_485.jpg" width="250" />
